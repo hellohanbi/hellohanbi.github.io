@@ -3,6 +3,7 @@ import { defineConfig } from 'astro/config'
 import mdx from '@astrojs/mdx'
 import sitemap from '@astrojs/sitemap'
 import pagefind from 'astro-pagefind'
+import remarkGfm from 'remark-gfm'
 import { remarkReadingTime } from './src/utils/readTime'
 import tailwindcss from '@tailwindcss/vite'
 
@@ -30,7 +31,14 @@ export default defineConfig({
   },
 
   markdown: {
-    remarkPlugins: [remarkReadingTime],
+    // remark-gfm is registered explicitly rather than relying on `markdown.gfm`.
+    // In Astro 6 `markdown.gfm` is an un-defaulted optional (and deprecated), so
+    // it resolves to `undefined`; @astrojs/mdx then spreads that `undefined` over
+    // its own `gfm: true` default and drops GFM entirely. The result is that
+    // tables/strikethrough work in `.md` but silently render as literal text in
+    // `.mdx` — which is the format every post here uses. unified() dedupes a
+    // plugin registered twice, so this stays safe for `.md` files too.
+    remarkPlugins: [remarkGfm, remarkReadingTime],
     shikiConfig: {
       theme: 'github-dark',
       wrap: true,

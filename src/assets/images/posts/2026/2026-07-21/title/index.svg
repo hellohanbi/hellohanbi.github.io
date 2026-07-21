@@ -1,0 +1,77 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 1200 630"
+  width="1200"
+  height="630"
+  role="img"
+  aria-label="글 작성 템플릿"
+>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="55%" stop-color="#1f2b3a" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path
+        d="M40 0H0V40"
+        fill="none"
+        stroke="#ffffff"
+        stroke-opacity="0.05"
+        stroke-width="1"
+      />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect width="1200" height="630" fill="url(#grid)" />
+
+  <!-- accent bar -->
+  <rect x="120" y="250" width="72" height="8" rx="4" fill="url(#accent)" />
+
+  <!-- code brackets motif -->
+  <g
+    fill="none"
+    stroke="url(#accent)"
+    stroke-width="14"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    opacity="0.9"
+  >
+    <path d="M860 230 L790 315 L860 400" />
+    <path d="M1000 230 L1070 315 L1000 400" />
+  </g>
+  <path
+    d="M950 210 L910 420"
+    stroke="#ffffff"
+    stroke-opacity="0.35"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+
+  <!-- title text -->
+  <text
+    x="120"
+    y="345"
+    fill="#f8fafc"
+    font-family="Manrope, ui-sans-serif, system-ui, sans-serif"
+    font-size="76"
+    font-weight="800"
+  >
+    글 작성 템플릿
+  </text>
+  <text
+    x="120"
+    y="404"
+    fill="#94a3b8"
+    font-family="Manrope, ui-sans-serif, system-ui, sans-serif"
+    font-size="30"
+    font-weight="500"
+  >
+    hellohanbi.dev · MDX 문법 레퍼런스
+  </text>
+</svg>
