@@ -11,7 +11,7 @@ const t = useTranslations(lang)
 const tags = await getTags()
 ---
 
-<BaseLayout title="Tags">
+<BaseLayout title={t('tags.title')}>
   <TitlePage title={t('tags.title')} />
   <section class="flex justify-center flex-wrap gap-x-2 gap-y-4">
     {

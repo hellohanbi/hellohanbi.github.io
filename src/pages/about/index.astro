@@ -1,41 +1,34 @@
 ---
-import { Image } from 'astro:assets'
 import BaseLayout from '@/layouts/BaseLayout'
-import hachiware from '../../assets/images/pages/hachiware.jpg'
+import { getLangFromUrl, useTranslations } from '@/i18n/utils'
+import { siteConfig } from '@/site-config'
+
+const lang = getLangFromUrl(Astro.url)
+const t = useTranslations(lang)
+
+const githubUrl = 'https://github.com/hellohanbi'
 ---
 
-<BaseLayout title="about">
+<BaseLayout title={t('nav.about')}>
   <main class="space-y-10">
-    <section class="flex flex-wrap md:flex-nowrap items-center">
-      <section class="space-y-5">
-        <span class="font-semibold">Hello, I am</span>
-        <h1 class="text-3xl font-bold">Nano@Gaomingzhao</h1>
-        <article class="md:w-8/12 text-slate-500 space-y-2">
-          <p>
-            There have many opinions about the stuffs like web development,
-            scripts, technologies, life philosophy etc.
-          </p>
-          <p>
-            We do not provide muti-language translation to every paper, those
-            contents will be written in a single languages such as english or
-            japanese depends on my mood.
-          </p>
-          <p>Enjoy and have fun!</p>
-        </article>
+    <section class="space-y-5">
+      <span class="font-semibold">안녕하세요, 저는</span>
+      <h1 class="text-3xl font-bold">{siteConfig.author}</h1>
 
-        <button
-          class="bg-grayDeep text-white ring-2 font-semibold py-2 px-4 rounded-xl"
-        >
-          <a href="https://github.com/gaomingzhao666"> Find me on Github </a>
-        </button>
-      </section>
+      <article class="md:w-8/12 text-slate-500 space-y-2">
+        <p>
+          개발하면서 배운 것들을 기록하는 블로그입니다. 공부한 내용을 정리하고,
+          만들면서 부딪힌 문제와 그걸 어떻게 풀었는지를 남깁니다.
+        </p>
+        <p>글은 한국어로 쓰고, 일부는 영어로도 옮깁니다.</p>
+      </article>
 
-      <Image
-        src={hachiware}
-        format="webp"
-        class="hidden md:block md:size-4/12 rounded-3xl hover:scale-105 transition-transform"
-        alt="img of Nano avatar"
-      />
+      <a
+        href={githubUrl}
+        class="inline-block bg-grayDeep text-white ring-2 font-semibold py-2 px-4 rounded-xl hover:scale-105 transition-transform"
+      >
+        GitHub에서 보기
+      </a>
     </section>
   </main>
 </BaseLayout>
