@@ -1,0 +1,15 @@
+# Normalize to LF in the repo and in the working tree.
+# The machine has a global core.autocrlf=true (Windows-oriented); this keeps
+# this repo on LF without touching the global config used by other projects.
+* text=auto eol=lf
+
+# Binary assets — never touch
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.avif binary
+*.ico binary
+*.woff binary
+*.woff2 binary

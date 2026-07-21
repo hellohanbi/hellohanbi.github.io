@@ -1,0 +1,17 @@
+{
+  "nav.home": "홈",
+  "nav.about": "소개",
+  "nav.tags": "태그",
+  "nav.navigation": "메뉴",
+
+  "tags.title": "태그",
+  "index.title": "블로그",
+  "index.latestPosts": "최근 글",
+
+  "published": "게시일",
+  "minutes": "분 읽기",
+  "share": "공유",
+  "index": "목차",
+  "relatedPosts": "관련 글",
+  "noRelatedPosts": "아직 관련 글이 없습니다 :("
+}
