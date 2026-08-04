@@ -27,7 +27,8 @@ node_modules
 __pycache__/
 *.pyc
 
-# local-only: agent harness, story/handover docs, personal notes
+# local-only workspace — NEVER commit (public repo).
+# harness rules / blog content drafts / personal career notes. See hanbis/README.md
 hanbis/
 
 # IDE
